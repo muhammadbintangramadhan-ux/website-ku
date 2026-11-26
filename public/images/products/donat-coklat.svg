@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF9F1"/>
+  <circle cx="200" cy="150" r="105" fill="#F3DFC4" opacity="0.65"/>
+  <ellipse cx="200" cy="216" rx="105" ry="16" fill="#E6CBA8"/>
+  <!-- Donut dough -->
+  <ellipse cx="200" cy="154" rx="92" ry="62" fill="#D99042" stroke="#6B351D" stroke-width="3"/>
+  <!-- Chocolate glaze -->
+  <path d="M114 148 C114 114, 152 94, 200 94 C248 94, 286 114, 286 148 C282 162, 264 156, 250 166 C236 176, 218 164, 200 172 C182 164, 164 176, 150 166 C136 156, 118 162, 114 148 Z" fill="#4B2B19"/>
+  <!-- Donut hole -->
+  <ellipse cx="200" cy="150" rx="28" ry="18" fill="#FFF9F1" stroke="#6B351D" stroke-width="3"/>
+  <!-- Sprinkles -->
+  <rect x="148" y="118" width="12" height="4" rx="2" transform="rotate(25 148 118)" fill="#F3DFC4"/>
+  <rect x="230" y="114" width="12" height="4" rx="2" transform="rotate(-20 230 114)" fill="#D99042"/>
+  <rect x="172" y="106" width="12" height="4" rx="2" transform="rotate(-12 172 106)" fill="#FFF4E2"/>
+  <rect x="252" y="136" width="12" height="4" rx="2" transform="rotate(35 252 136)" fill="#F3DFC4"/>
+  <rect x="136" y="138" width="12" height="4" rx="2" transform="rotate(-30 136 138)" fill="#D99042"/>
+</svg>

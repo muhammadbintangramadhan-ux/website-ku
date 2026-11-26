@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF9F1"/>
+  <circle cx="200" cy="150" r="105" fill="#F3DFC4" opacity="0.65"/>
+  <ellipse cx="200" cy="215" rx="115" ry="18" fill="#E6CBA8"/>
+  <!-- Chocolate Bread Bun -->
+  <path d="M95 195 C95 120, 140 85, 200 85 C260 85, 305 120, 305 195 C305 210, 290 218, 200 218 C110 218, 95 210, 95 195 Z" fill="#D99042" stroke="#6B351D" stroke-width="3"/>
+  <!-- Glossy Chocolate Topping -->
+  <path d="M118 145 C135 98, 265 98, 282 145 C270 162, 250 150, 232 165 C215 178, 195 152, 172 168 C150 182, 130 158, 118 145 Z" fill="#4B2B19"/>
+  <path d="M155 116 C175 106, 210 105, 230 112" stroke="#8C5336" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Chocolate chips -->
+  <circle cx="165" cy="136" r="5" fill="#6B351D"/>
+  <circle cx="215" cy="130" r="6" fill="#6B351D"/>
+  <circle cx="242" cy="144" r="4.5" fill="#6B351D"/>
+  <!-- Warm steam lines -->
+  <path d="M165 68 C160 56, 170 46, 165 34" stroke="#D99042" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M200 62 C195 50, 205 40, 200 28" stroke="#D99042" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M235 68 C230 56, 240 46, 235 34" stroke="#D99042" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

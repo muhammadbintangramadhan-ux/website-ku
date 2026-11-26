@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF9F1"/>
+  <circle cx="200" cy="150" r="105" fill="#F3DFC4" opacity="0.65"/>
+  <ellipse cx="200" cy="212" rx="125" ry="18" fill="#E6CBA8"/>
+  <!-- Croissant crescent body -->
+  <path d="M88 185 C82 150, 128 96, 200 96 C272 96, 318 150, 312 185 C304 205, 276 202, 260 185 C244 168, 224 166, 200 166 C176 166, 156 168, 140 185 C124 202, 96 205, 88 185 Z" fill="#D99042" stroke="#6B351D" stroke-width="3"/>
+  <!-- Center puffy layer -->
+  <path d="M150 110 C175 88, 225 88, 250 110 C258 135, 255 162, 240 176 C215 170, 185 170, 160 176 C145 162, 142 135, 150 110 Z" fill="#E3A154" stroke="#6B351D" stroke-width="2.5"/>
+  <!-- Layer creases -->
+  <path d="M120 138 C135 152, 138 172, 132 190" stroke="#6B351D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M280 138 C265 152, 262 172, 268 190" stroke="#6B351D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M172 108 C185 102, 215 102, 228 108" stroke="#FFF4E2" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+</svg>

@@ -1,0 +1,365 @@
+:root {
+    --rk-cream: #FFF4E2;
+    --rk-light-cream: #FFF9F1;
+    --rk-chocolate: #6B351D;
+    --rk-dark-brown: #4B2B19;
+    --rk-golden: #D99042;
+    --rk-terracotta: #A64218;
+    --rk-terracotta-hover: #86320F;
+    --rk-beige: #F3DFC4;
+    --rk-white: #FFFFFF;
+    --rk-text: #4B2B19;
+    --rk-text-muted: #7C5844;
+    --rk-shadow-sm: 0 6px 20px rgba(75, 43, 25, 0.06);
+    --rk-shadow-md: 0 12px 32px rgba(75, 43, 25, 0.10);
+    --rk-radius-lg: 1.25rem;
+    --rk-radius-xl: 1.75rem;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--rk-cream);
+    color: var(--rk-text);
+    overflow-x: hidden;
+    line-height: 1.65;
+}
+
+h1, h2, h3, h4, .font-display {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    color: var(--rk-dark-brown);
+}
+
+/* Navbar */
+.rk-navbar {
+    background-color: rgba(255, 249, 241, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--rk-beige);
+    transition: box-shadow 0.25s ease, background-color 0.25s ease;
+    padding-top: 0.65rem;
+    padding-bottom: 0.65rem;
+}
+
+.rk-navbar.scrolled {
+    box-shadow: var(--rk-shadow-sm);
+    background-color: rgba(255, 249, 241, 0.98);
+}
+
+.rk-nav-link {
+    color: var(--rk-chocolate) !important;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.95rem !important;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+}
+
+.rk-nav-link:hover,
+.rk-nav-link.active {
+    color: var(--rk-terracotta) !important;
+    background-color: var(--rk-beige);
+}
+
+/* Buttons */
+.btn-rk-primary {
+    background-color: var(--rk-terracotta);
+    color: var(--rk-white);
+    border: 1.5px solid var(--rk-terracotta);
+    border-radius: 999px;
+    font-weight: 600;
+    padding: 0.62rem 1.4rem;
+    transition: all 0.25s ease;
+}
+
+.btn-rk-primary:hover,
+.btn-rk-primary:focus {
+    background-color: var(--rk-dark-brown);
+    border-color: var(--rk-dark-brown);
+    color: var(--rk-white);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(75, 43, 25, 0.18);
+}
+
+.btn-rk-secondary {
+    background-color: var(--rk-light-cream);
+    color: var(--rk-chocolate);
+    border: 1.5px solid var(--rk-golden);
+    border-radius: 999px;
+    font-weight: 600;
+    padding: 0.62rem 1.4rem;
+    transition: all 0.25s ease;
+}
+
+.btn-rk-secondary:hover,
+.btn-rk-secondary:focus {
+    background-color: var(--rk-chocolate);
+    border-color: var(--rk-chocolate);
+    color: var(--rk-white);
+    transform: translateY(-2px);
+}
+
+.btn-rk-cart-icon {
+    position: relative;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--rk-cream);
+    border: 1.5px solid var(--rk-beige);
+    color: var(--rk-chocolate);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-rk-cart-icon:hover {
+    background-color: var(--rk-beige);
+    color: var(--rk-terracotta);
+    transform: translateY(-1px);
+}
+
+.rk-cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 999px;
+    background-color: var(--rk-terracotta);
+    color: var(--rk-white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--rk-light-cream);
+}
+
+/* Hero Section */
+.rk-hero {
+    background-color: var(--rk-light-cream);
+    border-bottom: 1px solid var(--rk-beige);
+    position: relative;
+    overflow: hidden;
+}
+
+.rk-pill-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background-color: var(--rk-beige);
+    color: var(--rk-chocolate);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+}
+
+.rk-hero-visual {
+    background-color: var(--rk-cream);
+    border: 2px solid var(--rk-beige);
+    border-radius: var(--rk-radius-xl);
+    padding: 1rem;
+    box-shadow: var(--rk-shadow-md);
+}
+
+/* Feature Cards */
+.rk-feature-card {
+    background-color: var(--rk-white);
+    border: 1px solid var(--rk-beige);
+    border-radius: var(--rk-radius-lg);
+    padding: 1.65rem 1.35rem;
+    height: 100%;
+    box-shadow: var(--rk-shadow-sm);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rk-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--rk-shadow-md);
+}
+
+.rk-feature-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    background-color: var(--rk-cream);
+    border: 1px solid var(--rk-beige);
+    color: var(--rk-terracotta);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Product Cards */
+.rk-product-card {
+    background-color: var(--rk-white);
+    border: 1px solid var(--rk-beige);
+    border-radius: var(--rk-radius-lg);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--rk-shadow-sm);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.rk-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--rk-shadow-md);
+    border-color: var(--rk-golden);
+}
+
+.rk-product-thumb {
+    position: relative;
+    background-color: var(--rk-light-cream);
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.rk-product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.rk-product-card:hover .rk-product-thumb img {
+    transform: scale(1.06);
+}
+
+.rk-product-badge {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    background-color: var(--rk-terracotta);
+    color: var(--rk-white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.3rem 0.72rem;
+    border-radius: 999px;
+    box-shadow: 0 4px 10px rgba(75, 43, 25, 0.18);
+}
+
+.rk-category-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--rk-chocolate);
+    background-color: var(--rk-cream);
+    border: 1px solid var(--rk-beige);
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+.rk-price {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--rk-terracotta);
+}
+
+/* Section Backgrounds */
+.rk-section-light {
+    background-color: var(--rk-light-cream);
+}
+
+.rk-section-cream {
+    background-color: var(--rk-cream);
+}
+
+/* Category Filter Pills */
+.rk-filter-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.48rem 1.05rem;
+    border-radius: 999px;
+    background-color: var(--rk-white);
+    border: 1.5px solid var(--rk-beige);
+    color: var(--rk-chocolate);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.rk-filter-pill:hover,
+.rk-filter-pill.active {
+    background-color: var(--rk-chocolate);
+    border-color: var(--rk-chocolate);
+    color: var(--rk-white);
+}
+
+/* Footer */
+.rk-footer {
+    background-color: var(--rk-dark-brown);
+    color: var(--rk-cream);
+    position: relative;
+}
+
+.rk-footer a {
+    color: var(--rk-beige);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.rk-footer a:hover {
+    color: var(--rk-golden);
+}
+
+.rk-footer-divider {
+    border-color: rgba(243, 223, 196, 0.18);
+}
+
+/* Form Controls */
+.rk-input {
+    border: 1.5px solid var(--rk-beige);
+    border-radius: 0.85rem;
+    background-color: var(--rk-white);
+    color: var(--rk-dark-brown);
+    padding: 0.65rem 1rem;
+}
+
+.rk-input:focus {
+    border-color: var(--rk-golden);
+    box-shadow: 0 0 0 0.2rem rgba(217, 144, 66, 0.2);
+}
+
+/* Cart Offcanvas */
+.rk-offcanvas {
+    background-color: var(--rk-light-cream);
+    color: var(--rk-dark-brown);
+}
+
+.rk-cart-item {
+    background-color: var(--rk-white);
+    border: 1px solid var(--rk-beige);
+    border-radius: 1rem;
+    padding: 0.85rem;
+}
+
+.rk-qty-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--rk-beige);
+    background-color: var(--rk-cream);
+    color: var(--rk-chocolate);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.rk-qty-btn:hover {
+    background-color: var(--rk-beige);
+}

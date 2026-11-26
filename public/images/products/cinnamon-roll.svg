@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF9F1"/>
+  <circle cx="200" cy="150" r="105" fill="#F3DFC4" opacity="0.65"/>
+  <ellipse cx="200" cy="215" rx="110" ry="18" fill="#E6CBA8"/>
+  <!-- Cinnamon Roll base -->
+  <ellipse cx="200" cy="162" rx="92" ry="62" fill="#D99042" stroke="#6B351D" stroke-width="3"/>
+  <!-- Cinnamon swirl -->
+  <path d="M200 162 C200 152, 212 148, 218 156 C226 166, 214 182, 198 182 C176 182, 166 160, 174 142 C184 120, 220 116, 240 134 C264 156, 254 198, 210 206 C160 214, 130 178, 136 140" stroke="#6B351D" stroke-width="6" stroke-linecap="round"/>
+  <!-- Sweet vanilla glaze -->
+  <path d="M138 130 C165 104, 240 106, 266 136 C252 146, 232 138, 216 146 C198 156, 178 136, 160 144 C146 150, 136 140, 138 130 Z" fill="#FFF9F1" opacity="0.92"/>
+</svg>

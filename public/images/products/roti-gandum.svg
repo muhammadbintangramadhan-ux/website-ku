@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF9F1"/>
+  <circle cx="200" cy="150" r="105" fill="#F3DFC4" opacity="0.65"/>
+  <ellipse cx="200" cy="215" rx="118" ry="18" fill="#E6CBA8"/>
+  <!-- Artisan sourdough/wheat loaf -->
+  <path d="M90 192 C90 120, 138 86, 200 86 C262 86, 310 120, 310 192 C310 208, 286 216, 200 216 C114 216, 90 208, 90 192 Z" fill="#C67D38" stroke="#6B351D" stroke-width="3"/>
+  <path d="M148 112 C164 128, 170 146, 166 164" stroke="#FFF4E2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M196 106 C212 122, 218 140, 214 158" stroke="#FFF4E2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M242 116 C256 130, 260 146, 256 162" stroke="#FFF4E2" stroke-width="5" stroke-linecap="round"/>
+</svg>

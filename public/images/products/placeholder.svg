@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" fill="#FFF4E2"/>
+  <circle cx="200" cy="145" r="80" fill="#F3DFC4"/>
+  <path d="M135 175 C135 125, 165 102, 200 102 C235 102, 265 125, 265 175 Z" fill="#D99042" stroke="#6B351D" stroke-width="3"/>
+  <path d="M170 122 L176 146 M200 116 L206 142 M230 124 L235 146" stroke="#FFF4E2" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="125" y="172" width="150" height="12" rx="6" fill="#A64218"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" fill="#6B351D">RotiKita Bakery</text>
+</svg>

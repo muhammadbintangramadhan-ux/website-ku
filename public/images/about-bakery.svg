@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <rect width="560" height="440" rx="32" fill="#FFF9F1"/>
+  <!-- Bakery shelf & warm window -->
+  <rect x="44" y="42" width="472" height="230" rx="22" fill="#F3DFC4"/>
+  <rect x="64" y="62" width="200" height="170" rx="16" fill="#FFF4E2" stroke="#D99042" stroke-width="2.5"/>
+  <!-- Oven / warm arch -->
+  <path d="M98 232 V140 C98 104, 128 84, 164 84 C200 84, 230 104, 230 140 V232 Z" fill="#A64218"/>
+  <path d="M114 232 V146 C114 118, 136 102, 164 102 C192 102, 214 118, 214 146 V232 Z" fill="#4B2B19"/>
+  <ellipse cx="164" cy="196" rx="38" ry="18" fill="#D99042" opacity="0.85"/>
+  <!-- Display shelves right -->
+  <rect x="292" y="120" width="196" height="12" rx="6" fill="#6B351D"/>
+  <rect x="292" y="202" width="196" height="12" rx="6" fill="#6B351D"/>
+  <!-- Loaves on shelves -->
+  <path d="M312 120 C312 94, 332 82, 354 82 C376 82, 396 94, 396 120 Z" fill="#D99042" stroke="#4B2B19" stroke-width="2"/>
+  <path d="M412 120 C412 96, 430 86, 448 86 C466 86, 480 96, 480 120 Z" fill="#C67D38" stroke="#4B2B19" stroke-width="2"/>
+  <ellipse cx="344" cy="186" rx="32" ry="16" fill="#E3A154" stroke="#4B2B19" stroke-width="2"/>
+  <ellipse cx="436" cy="186" rx="32" ry="16" fill="#4B2B19"/>
+  <ellipse cx="436" cy="182" rx="22" ry="8" fill="#D99042"/>
+  <!-- Wooden counter -->
+  <rect x="32" y="272" width="496" height="124" rx="18" fill="#6B351D"/>
+  <rect x="24" y="264" width="512" height="20" rx="10" fill="#D99042"/>
+  <!-- Signboard on counter -->
+  <rect x="172" y="308" width="216" height="58" rx="12" fill="#FFF9F1" stroke="#F3DFC4" stroke-width="2"/>
+  <text x="280" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#4B2B19">RotiKita Bakery</text>
+  <text x="280" y="354" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#A64218" letter-spacing="2">FRESH EVERY MORNING</text>
+</svg>

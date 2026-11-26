@@ -53,6 +53,11 @@
                     <li class="nav-item">
                         <a class="nav-link rk-nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">Kontak</a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link rk-nav-link {{ request()->routeIs('admin.*') ? 'active' : '' }}" href="{{ auth()->check() ? route('admin.dashboard') : route('admin.login') }}">
+                            <i class="bi bi-shield-lock me-1"></i>Admin
+                        </a>
+                    </li>
                 </ul>
 
                 <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
